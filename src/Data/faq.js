@@ -18,6 +18,12 @@ export const faq = [
       "Je travaille principalement avec des clients de Charente-Maritime, où je peux me déplacer si besoin, mais j'accompagne aussi des clients partout en France à distance, avec des points d'étape réguliers par email, visio ou messagerie.",
   },
   {
+    id: 6,
+    question: "Vous occupez-vous de l'hébergement et du nom de domaine ?",
+    answer:
+      "Oui, je m'occupe de toute la mise en ligne : réservation du nom de domaine, choix et configuration de l'hébergement. L'hébergement et le domaine sont à votre nom, vous en restez propriétaire. Leur coût est réglé directement auprès du prestataire et vous est indiqué dès le devis.",
+  },
+  {
     id: 4,
     question: 'Proposez-vous un suivi après la mise en ligne ?',
     answer:

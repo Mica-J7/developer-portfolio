@@ -24,6 +24,35 @@
       "type": "perso"
     },
     {
+      "id": 12,
+      "title": "Cassandra Jongeau",
+      "description": "Site vitrine sur mesure d'une maquettiste PAO freelance, à la direction graphique inspirée de l'édition, avec un back-office pensé pour que la cliente soit autonome.",
+      "featuresLabel": "Sur le site :",
+      "technicalLabel": "Back-office (Sanity Studio) :",
+      "features": [
+        "Accueil en une page : présentation, services, réalisations, tarifs et contact",
+        "Une page par projet : grande image d'en-tête fixe, fiche technique, galerie et navigation entre projets",
+        "Visionneuse d'images plein écran, utilisable au clavier et au balayage sur mobile",
+        "Formulaire de contact avec pièces jointes, anti-spam sans captcha, fonctionnel même sans JavaScript",
+        "Animations soignées au défilement et au survol, désactivées si l'utilisateur préfère moins d'animations",
+        "SEO complet : sitemap, balises canoniques, images de partage, données structurées et page de service dédiée"
+      ],
+      "technical": [
+        "Gestion des réalisations, prestations, tarifs et réglages, avec ordre des projets au glisser-déposer",
+        "Aperçu en direct des brouillons avant publication, avec accès protégé",
+        "Outil de recadrage maison qui impose le format attendu par le site",
+        "Avertissement si une image est trop petite pour rester nette sur grand écran",
+        "Adresses de pages générées depuis le titre, puis figées pour ne pas casser les liens partagés",
+        "Site reconstruit automatiquement à chaque publication",
+        "Ergonomie retouchée et Studio traduit en français pour une utilisatrice non technique"
+      ],
+      "image": "/images-projects/cassandrajongeau.webp",
+      "imageAlt": "Capture d'écran du site vitrine de Cassandra Jongeau, maquettiste PAO freelance, à la mise en page inspirée de l'édition.",
+      "techs": ["Astro", "TypeScript", "Tailwind", "Sanity", "GROQ", "Resend"],
+      "live": "https://cassandrajongeau.fr",
+      "type": "client"
+    },
+    {
       "id": 10,
       "title": "Kheez",
       "description": "Site WordPress d'un service de conciergerie de luxe à Paris : reprise du module de réservation, corrections, performances, maintenance et lancement d'une campagne Google Ads.",
